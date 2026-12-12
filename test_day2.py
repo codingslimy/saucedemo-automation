@@ -38,4 +38,4 @@ time.sleep(1)
 driver.find_element(By.XPATH, "//a[text()='Logout']").click()
 time.sleep(1)
 
-input("Press Enter to close...")
+#input("Press Enter to close...")

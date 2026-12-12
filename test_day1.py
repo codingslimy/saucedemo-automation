@@ -15,4 +15,4 @@ print("Login Done! Current URL:", driver.current_url)
 print("Page Title:", driver.title)
 
 # driver.quit()  <-- Comment this out for now
-input("Press Enter to close browser...")  # Browser will stay open till you press Enter
+#input("Press Enter to close browser...")  # Browser will stay open till you press Enter
